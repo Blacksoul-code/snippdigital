@@ -1,0 +1,6 @@
+{
+  "css.lint.unknownAtRules": "ignore",
+  "files.associations": { "*.css": "tailwindcss" },
+  "files.exclude": { ".next": true },
+  "files.watcherExclude": { "**/.next/**": true }
+}
